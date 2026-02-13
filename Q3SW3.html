@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+
+<div class="container-fluid">
+    
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+  </button>
+
+    <div class="collapse navbar-collapse" id="mynavbar">
+      
+      <ul class="navbar-nav me-auto">
+        
+        <li class="nav-item">
+          <a class="nav-link" href="page2.html" style="font-weight: bold; color: rgb(185, 160, 160);">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="page3.html" style="font-weight: bold; color: rgba(185, 160, 160);">Shop</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="page4.html" style="font-weight: bold; color: rgba(185, 160, 160)";>Locate</a>
+        </li>
+
+        </ul>
+
+ <h1 text-align: center;>Product Locator</h1>
+
+
+  <form class="d-flex">
+
+      <input class="form-control me-2" type="text" placeholder="Search">
+        
+      <button class="btn btn-warning" type="button" style="font-weight: bold; color: rgb(255, 255, 255);">Search</button>
+
+      </form>
+
+    </div>
+
+
+</div>
+
+</nav>
+
+<button type="button" class="btn btn-success" onclick=""window.location.reload ()">Refresh</button>
+
+    
+<div>
+
+
+</div>
+
+<div class="ok">
+        <h1 class="text-center">Budgeting and can't find a product that's fits your budget?</h1>
+         <h3 >Enter your budget and find the right product for you!</h3>
+
+    <div class="text-center container">
+        <br>
+        <p class="text-center text-light display-5" id="answer"></p>
+
+        <script>
+            var a = "Basic Calculator";
+            var b = 0;
+            document.getElementById("header2").innerHTML = a;
+            </script>
+
+        <br>
+
+    <form action="#">
+        <label for="num1">Enter first number</label>
+        <input type="number" id="num1" class="form-control" placeholder="type here.." required>
+
+        <br>
+
+    <form action="#">
+        <label for="num1">Enter second number</label>
+        <input type="number" id="num2" class="form-control" placeholder="type here.." required>
+
+         <br>
+
+                <button type="button" class="btn btn-light" onmouseover="calculate();">Calculate</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
